@@ -1,10 +1,10 @@
 <!-- ========================= HEADER BANNER ========================= -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Dinesh%20M&fontSize=64&fontColor=ffffff&fontAlignY=38&desc=Web%20Developer%20%7C%20React%20%C2%B7%20Java%20%C2%B7%20Spring%20Boot&descSize=20&descAlignY=60&animation=fadeIn" width="100%" alt="Dinesh M banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Dinesh%20M&fontSize=64&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20React%20%C2%B7%20Java%20%C2%B7%20Spring%20Boot&descSize=20&descAlignY=60&animation=fadeIn" width="100%" alt="Dinesh M banner" />
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=640&lines=Building+clean%2C+responsive+web+apps;Full-stack+with+React+%2B+Spring+Boot;B.Tech+IT+%40+Panimalar+Engineering+College;Open+to+full-time+web+developer+roles" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=640&lines=Building+clean%2C+responsive+full+stack+apps;Full-stack+with+React+%2B+Spring+Boot;B.Tech+IT+%40+Panimalar+Engineering+College;Open+to+full-time+full+stack+developer+roles" alt="Typing animation" />
 </a>
 
 <br/>
@@ -20,11 +20,11 @@
 
 ## 👨‍💻 About Me
 
-I'm a final-year **B.Tech Information Technology** student (2023-2027) at **Panimalar Engineering College, Chennai**, focused on building fast, clean, user-friendly web applications.
+I'm a final-year **B.Tech Information Technology** student (2023-2027) at **Panimalar Engineering College, Chennai**, focused on building fast, clean, user-friendly full stack applications.
 
 ```java
 public class Dinesh {
-    String role        = "Web Developer (Full-Stack)";
+    String role        = "Full Stack Developer";
     String location    = "Chennai, Tamil Nadu, India";
     String[] languages = {"English", "Tamil"};
     String learning    = "Spring Boot, REST APIs, API testing with Postman";
@@ -32,7 +32,7 @@ public class Dinesh {
 }
 ```
 - 🌱 Sharpening my **Data Structures & Algorithms** and backend fundamentals
-- 🎯 Looking for a **full-time web developer role** in Chennai
+- 🎯 Looking for a **full-time full stack developer role** in Chennai
 - ⚡ Fun fact: I'm 5-star in **Java on HackerRank**
 
 ---
@@ -63,25 +63,31 @@ public class Dinesh {
 
 ## 🚀 Featured Projects
 
-<div align="center">
-
-<a href="https://github.com/dineshm2716-hash/Student-erp">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=dineshm2716-hash&repo=Student-erp&theme=tokyonight&hide_border=true" alt="Student-erp" />
-</a>
-<a href="https://github.com/dineshm2716-hash/portfolio">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=dineshm2716-hash&repo=portfolio&theme=tokyonight&hide_border=true" alt="portfolio" />
-</a>
-<a href="https://github.com/dineshm2716-hash/grand-line-ai">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=dineshm2716-hash&repo=grand-line-ai&theme=tokyonight&hide_border=true" alt="grand-line-ai" />
-</a>
-
-</div>
-
-| Project | Highlights | Tech |
-|:--|:--|:--|
-| 🏫 **[Student-erp](https://github.com/dineshm2716-hash/Student-erp)** | Complete School ERP with JWT authentication and 5 user roles: Super Admin, Admin, Teacher, Student, Parent | `React` `Spring Boot` `MySQL` |
-| 🌐 **[portfolio](https://github.com/dineshm2716-hash/portfolio)** | Responsive personal portfolio, deployed on Vercel | `React` `Vite` |
-| 🤖 **[grand-line-ai](https://github.com/dineshm2716-hash/grand-line-ai)** | AI assistant web project | `JavaScript` |
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h3>🏫 <a href="https://github.com/dineshm2716-hash/Student-erp">Student-erp</a></h3>
+      <p>Complete School ERP with JWT authentication and 5 user roles: Super Admin, Admin, Teacher, Student, Parent.</p>
+      <p><code>React</code> <code>Spring Boot</code> <code>MySQL</code></p>
+      <img src="https://img.shields.io/github/languages/top/dineshm2716-hash/Student-erp?style=flat-square&color=2c5364" alt="Top language" />
+      <img src="https://img.shields.io/github/last-commit/dineshm2716-hash/Student-erp?style=flat-square&color=0e75b6" alt="Last commit" />
+    </td>
+    <td width="33%" valign="top">
+      <h3>🌐 <a href="https://github.com/dineshm2716-hash/portfolio">portfolio</a></h3>
+      <p>Responsive personal developer portfolio, deployed on Vercel.</p>
+      <p><code>React</code> <code>Vite</code></p>
+      <img src="https://img.shields.io/github/languages/top/dineshm2716-hash/portfolio?style=flat-square&color=2c5364" alt="Top language" />
+      <img src="https://img.shields.io/github/last-commit/dineshm2716-hash/portfolio?style=flat-square&color=0e75b6" alt="Last commit" />
+    </td>
+    <td width="33%" valign="top">
+      <h3>🤖 <a href="https://github.com/dineshm2716-hash/grand-line-ai">grand-line-ai</a></h3>
+      <p>AI assistant web project.</p>
+      <p><code>JavaScript</code></p>
+      <img src="https://img.shields.io/github/languages/top/dineshm2716-hash/grand-line-ai?style=flat-square&color=2c5364" alt="Top language" />
+      <img src="https://img.shields.io/github/last-commit/dineshm2716-hash/grand-line-ai?style=flat-square&color=0e75b6" alt="Last commit" />
+    </td>
+  </tr>
+</table>
 
 <details>
 <summary><b>📦 More projects I've built</b></summary>
@@ -94,16 +100,15 @@ public class Dinesh {
 
 ---
 
-## 📊 GitHub Stats
+## 📊 GitHub Activity
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=dineshm2716-hash&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dineshm2716-hash&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Top languages" />
-
 <img src="https://streak-stats.demolab.com?user=dineshm2716-hash&theme=tokyonight&hide_border=true&background=0d1117" alt="GitHub streak" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=dineshm2716-hash&theme=tokyo-night&hide_border=true&area=true" alt="Activity graph" />
+<br/><br/>
+
+<img src="https://ghchart.rshah.org/2c5364/dineshm2716-hash" alt="Contribution chart" width="90%" />
 
 </div>
 
@@ -116,7 +121,7 @@ public class Dinesh {
 | 🏁 | Participant, **Smart India Hackathon (SIH)** |
 | 📜 | **Data Science for Engineers**, NPTEL |
 | 📜 | **Web Development**, Test Yantra |
-| 📜 | ** Fundamentals of Java**, Test Yantra |
+| 📜 | **Fundamentals of Java**, Test Yantra |
 
 ---
 
