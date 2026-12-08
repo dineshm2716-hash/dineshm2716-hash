@@ -1,77 +1,140 @@
+<!-- ========================= HEADER BANNER ========================= -->
 <div align="center">
 
-# Hi, I'm Dinesh 👋
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Dinesh%20M&fontSize=64&fontColor=ffffff&fontAlignY=38&desc=Web%20Developer%20%7C%20React%20%C2%B7%20Java%20%C2%B7%20Spring%20Boot&descSize=20&descAlignY=60&animation=fadeIn" width="100%" alt="Dinesh M banner" />
 
-### Aspiring Web Developer · B.Tech IT @ Panimalar Engineering College · Chennai 🇮🇳
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=640&lines=Building+clean%2C+responsive+web+apps;Full-stack+with+React+%2B+Spring+Boot;B.Tech+IT+%40+Panimalar+Engineering+College;Open+to+full-time+web+developer+roles" alt="Typing animation" />
+</a>
 
-![Profile views](https://komarev.com/ghpvc/?username=dineshm2716-hash&color=0e75b6&style=flat-square)
+<br/>
+
+![Profile Views](https://komarev.com/ghpvc/?username=dineshm2716-hash&label=Profile+Views&color=0e75b6&style=flat-square)
+![Followers](https://img.shields.io/github/followers/dineshm2716-hash?label=Followers&style=flat-square&color=2c5364)
+![Repos](https://img.shields.io/badge/Public%20Repos-3-2c5364?style=flat-square)
+![Location](https://img.shields.io/badge/Based%20in-Chennai%2C%20India-0f2027?style=flat-square&logo=googlemaps&logoColor=white)
 
 </div>
 
 ---
 
-## 🚀 About Me
+## 👨‍💻 About Me
 
-- 🎓 Final-year B.Tech Information Technology student (2023–2027)
-- 💼 Web Development intern at **ZTOI TECH**
-- 🔍 **Open to full-time web developer roles** in Chennai (startups preferred)
-- 🌱 Currently learning: full-stack development with Spring Boot, plus API testing with Postman
-- 🗣️ Languages: English, Tamil
+I'm a final-year **B.Tech Information Technology** student (2023-2027) at **Panimalar Engineering College, Chennai**, focused on building fast, clean, user-friendly web applications.
+
+```java
+public class Dinesh {
+    String role        = "Web Developer (Full-Stack)";
+    String location    = "Chennai, Tamil Nadu, India";
+    String[] languages = {"English", "Tamil"};
+    String learning    = "Spring Boot, REST APIs, API testing with Postman";
+    boolean openToWork = true; // full-time roles, startups welcome
+}
+```
+
+- 🔭 Currently building a **School ERP** with role-based access (React + Spring Boot + MySQL)
+- 🌱 Sharpening my **Data Structures & Algorithms** and backend fundamentals
+- 🎯 Looking for a **full-time web developer role** in Chennai
+- ⚡ Fun fact: I'm 5-star in **Java on HackerRank**
+
+---
 
 ## 🛠️ Tech Stack
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
+<div align="center">
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+**Languages**
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+<img src="https://skillicons.dev/icons?i=java,js,python,c&theme=dark" alt="Languages" />
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+**Frontend**
 
-## 📂 Featured Projects
+<img src="https://skillicons.dev/icons?i=react,vite,html,css,tailwind&theme=dark" alt="Frontend" />
 
-| Project | What it does | Stack |
-|---|---|---|
-| [**Student-erp**](https://github.com/dineshm2716-hash/Student-erp) | School ERP with JWT auth and 5 user roles (Super Admin, Admin, Teacher, Student, Parent) | React, Spring Boot, MySQL |
-| [**portfolio**](https://github.com/dineshm2716-hash/portfolio) | My personal developer portfolio, deployed on Vercel | React, Vite |
-| [**grand-line-ai**](https://github.com/dineshm2716-hash/grand-line-ai) | AI assistant project | JavaScript |
+**Backend & Database**
+
+<img src="https://skillicons.dev/icons?i=nodejs,spring,mysql,firebase&theme=dark" alt="Backend" />
+
+**Tools**
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,figma,postman,vercel&theme=dark" alt="Tools" />
+
+</div>
+
+---
+
+## 🚀 Featured Projects
+
+<div align="center">
+
+<a href="https://github.com/dineshm2716-hash/Student-erp">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=dineshm2716-hash&repo=Student-erp&theme=tokyonight&hide_border=true" alt="Student-erp" />
+</a>
+<a href="https://github.com/dineshm2716-hash/portfolio">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=dineshm2716-hash&repo=portfolio&theme=tokyonight&hide_border=true" alt="portfolio" />
+</a>
+<a href="https://github.com/dineshm2716-hash/grand-line-ai">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=dineshm2716-hash&repo=grand-line-ai&theme=tokyonight&hide_border=true" alt="grand-line-ai" />
+</a>
+
+</div>
+
+| Project | Highlights | Tech |
+|:--|:--|:--|
+| 🏫 **[Student-erp](https://github.com/dineshm2716-hash/Student-erp)** | Complete School ERP with JWT authentication and 5 user roles: Super Admin, Admin, Teacher, Student, Parent | `React` `Spring Boot` `MySQL` |
+| 🌐 **[portfolio](https://github.com/dineshm2716-hash/portfolio)** | Responsive personal portfolio, deployed on Vercel | `React` `Vite` |
+| 🤖 **[grand-line-ai](https://github.com/dineshm2716-hash/grand-line-ai)** | AI assistant web project | `JavaScript` |
+
+<details>
+<summary><b>📦 More projects I've built</b></summary>
+<br/>
+
+- 🎵 **Musify**: music streaming app with React.js, Node.js, Firebase and Cloudinary
+- 🌍 **GeoValueAnalyzer**: geospatial analysis demo built with HTML and CSS
+
+</details>
+
+---
 
 ## 📊 GitHub Stats
 
 <div align="center">
 
-![Dinesh's GitHub stats](https://github-readme-stats.vercel.app/api?username=dineshm2716-hash&show_icons=true&theme=tokyonight&hide_border=true)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=dineshm2716-hash&layout=compact&theme=tokyonight&hide_border=true)
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=dineshm2716-hash&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="GitHub stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dineshm2716-hash&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Top languages" />
+
+<img src="https://streak-stats.demolab.com?user=dineshm2716-hash&theme=tokyonight&hide_border=true&background=0d1117" alt="GitHub streak" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=dineshm2716-hash&theme=tokyo-night&hide_border=true&area=true" alt="Activity graph" />
 
 </div>
 
-## 🏆 Highlights
+---
 
-- ⭐ 5-star in Java on HackerRank
-- 🏁 Participated in Smart India Hackathon (SIH)
-- 📜 Certifications: Data Science for Engineers (NPTEL), Web Development (Test Yantra), Introduction to Java (Infosys Springboard)
+## 🏆 Achievements & Certifications
+
+| | |
+|:--|:--|
+| 🏁 | Participant, **Smart India Hackathon (SIH)** |
+| 📜 | **Data Science for Engineers**, NPTEL |
+| 📜 | **Web Development**, Test Yantra |
+| 📜 | **Introduction to Java**, Infosys Springboard |
+
+---
 
 ## 📫 Let's Connect
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://YOUR-PORTFOLIO-URL.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR-LINKEDIN)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR-EMAIL)
-
 <div align="center">
 
-*Building things one commit at a time* ✨
+<a href="https://github.com/dineshm2716-hash"><img src="https://img.shields.io/badge/GitHub-dineshm2716--hash-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="https://linkedin.com/in/YOUR-LINKEDIN-ID"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://YOUR-PORTFOLIO.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Visit-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+<a href="mailto:YOUR-EMAIL@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20Hello-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+
+<br/><br/>
+
+*"First, solve the problem. Then, write the code."*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,100:0f2027&height=100&section=footer" width="100%" alt="footer" />
 
 </div>
