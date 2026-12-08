@@ -118,7 +118,7 @@ public class Dinesh {
 | 🏁 | Participant, **Smart India Hackathon (SIH)** |
 | 📜 | **Data Science for Engineers**, NPTEL |
 | 📜 | **Web Development**, Test Yantra |
-| 📜 | **Introduction to Java**, Infosys Springboard |
+| 📜 | ** Fundamentals of Java**, Test Yantra |
 
 ---
 
@@ -127,9 +127,9 @@ public class Dinesh {
 <div align="center">
 
 <a href="https://github.com/dineshm2716-hash"><img src="https://img.shields.io/badge/GitHub-dineshm2716--hash-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-<a href="https://linkedin.com/in/YOUR-LINKEDIN-ID"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://YOUR-PORTFOLIO.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Visit-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-<a href="mailto:YOUR-EMAIL@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20Hello-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://linkedin.com/in/dineshm2716"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://dineshm2716.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Visit-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+<a href="mailto:dineshm2716@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20Hello-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
 <br/><br/>
 
