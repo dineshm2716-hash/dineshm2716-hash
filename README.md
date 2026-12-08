@@ -31,8 +31,6 @@ public class Dinesh {
     boolean openToWork = true; // full-time roles, startups welcome
 }
 ```
-
-- 🔭 Currently building a **School ERP** with role-based access (React + Spring Boot + MySQL)
 - 🌱 Sharpening my **Data Structures & Algorithms** and backend fundamentals
 - 🎯 Looking for a **full-time web developer role** in Chennai
 - ⚡ Fun fact: I'm 5-star in **Java on HackerRank**
